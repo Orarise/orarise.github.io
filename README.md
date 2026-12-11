@@ -34,7 +34,7 @@ Données & confidentialité
 
 Statut du projet
 
-🚧 En développement. Cette page présente le projet et permet aux personnes intéressées de rejoindre la liste d'attente avant le lancement.
+🚧 En développement. Cette page présente l'application, disponible sur Google Play.
 
 Technologies envisagées
 
